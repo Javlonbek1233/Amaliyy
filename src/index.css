@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "Space Grotesk", monospace;
+  
+  --color-gold-50: #fbf8f3;
+  --color-gold-100: #f6efe0;
+  --color-gold-200: #eadbbf;
+  --color-gold-300: #dac398;
+  --color-gold-400: #C5A059;
+  --color-gold-500: #C5A059;
+  --color-gold-600: #a88343;
+  --color-gold-700: #8a6830;
+  --color-gold-800: #6d4f1f;
+  --color-gold-900: #523912;
+  --color-gold-950: #332107;
+  
+  --color-bronze: #C5A059;
+  --color-champagne: #f7f4eb;
+  --color-obsidian: #0A0A0A;
+  --color-obsidian-light: #141414;
+  --color-obsidian-subtle: #1A1A1A;
+
+  /* Custom high-luxury transitions */
+  --animate-spin-slow: spin 22s linear infinite;
+  --animate-ken-burns: ken-burns 35s ease-out infinite alternate;
+  --animate-fade-in: fade-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-scale-up: scale-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+  @keyframes ken-burns {
+    0% { transform: scale(1.02) translate(0, 0); }
+    100% { transform: scale(1.12) translate(-1%, -1%); }
+  }
+  @keyframes fade-in {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  @keyframes scale-up {
+    0% { opacity: 0; transform: scale(0.97) translateY(8px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--color-obsidian);
+    color: #f3f4f6;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+  
+  /* Smooth scrolling for elegant parallax feel */
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-obsidian);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-600);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-400);
+}

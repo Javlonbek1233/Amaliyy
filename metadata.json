@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Travel",
+  "description": "An ultra-premium luxury travel portal featuring high-definition backgrounds, interactive SVG maps, dynamic itinerary details, a comprehensive booking widget, scroll parallax, and modern fluid transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
